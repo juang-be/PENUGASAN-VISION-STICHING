@@ -3,7 +3,7 @@ import numpy as np
 import glob
 import os
 from PIL import Image
-
+#halooo
 # 1. Baca GPS dari Gambar pake exiftool
 def get_gps_latitude(file_path):
     try:
@@ -40,7 +40,7 @@ def create_mask(height, width):
 
 # program utama
 def main():
-    image_folder = "gambar"
+    image_folder = "gopro"
     all_files = glob.glob(image_folder + "/*.JPG")
     
     # 3. Urutkan berdasarkan koordinat GPS dari yang paling besar ke kecil (Utara ke Selatan)
